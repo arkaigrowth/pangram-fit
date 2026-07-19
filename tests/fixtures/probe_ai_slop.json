@@ -1,0 +1,25 @@
+{
+  "text": "In today's fast-paced world, leveraging cutting-edge solutions is no longer optional. Our innovative platform empowers teams to unlock their full potential and seamlessly navigate the ever-evolving digital landscape. By fostering synergy and embracing a culture of continuous improvement, we deliver unparalleled value to every stakeholder.",
+  "version": "3.3.2",
+  "headline": "AI Generated",
+  "prediction": "We believe that this document is fully AI-generated",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+    {
+      "text": "In today's fast-paced world, leveraging cutting-edge solutions is no longer optional. Our innovative platform empowers teams to unlock their full potential and seamlessly navigate the ever-evolving digital landscape. By fostering synergy and embracing a culture of continuous improvement, we deliver unparalleled value to every stakeholder.",
+      "label": "AI-Generated",
+      "ai_assistance_score": 0.9939057230949402,
+      "confidence": "High",
+      "start_index": 0,
+      "end_index": 340,
+      "word_count": 45,
+      "token_length": 66
+    }
+  ]
+}

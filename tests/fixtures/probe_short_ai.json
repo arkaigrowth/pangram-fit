@@ -1,0 +1,25 @@
+{
+  "text": "Our platform leverages cutting-edge AI to streamline your workflow effortlessly and unlock unparalleled value.",
+  "version": "3.3.2",
+  "headline": "AI Generated",
+  "prediction": "We believe that this document is fully AI-generated",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+    {
+      "text": "Our platform leverages cutting-edge AI to streamline your workflow effortlessly and unlock unparalleled value.",
+      "label": "AI-Generated",
+      "ai_assistance_score": 0.9907267689704895,
+      "confidence": "High",
+      "start_index": 0,
+      "end_index": 110,
+      "word_count": 14,
+      "token_length": 22
+    }
+  ]
+}

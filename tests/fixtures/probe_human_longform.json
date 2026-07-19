@@ -1,0 +1,25 @@
+{
+  "text": "So I finally got around to fixing the bike. took way longer than it should've because i didn't have the right size allen key, naturally, so there was a whole detour to the hardware store on milwaukee where the guy clearly did not want to be there. anyway the back brake was rubbing and it's been driving me nuts for like a month, that little tch tch tch sound every rotation. turns out the wheel wasn't seated right in the dropout, classic. five minute fix once i actually looked at it instead of assuming it was the pads. i spent twenty bucks on new pads i didn't need. they're in the drawer now with the other stuff i panic-bought. rode it around the block after and it's silent, which is honestly such a relief, small thing but it made my whole afternoon. might bike to work tomorrow if it doesn't rain, though the forecast keeps flip flopping so who knows.",
+  "version": "3.3.2",
+  "headline": "AI Generated",
+  "prediction": "We believe that this document is fully AI-generated",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+    {
+      "text": "So I finally got around to fixing the bike. took way longer than it should've because i didn't have the right size allen key, naturally, so there was a whole detour to the hardware store on milwaukee where the guy clearly did not want to be there. anyway the back brake was rubbing and it's been driving me nuts for like a month, that little tch tch tch sound every rotation. turns out the wheel wasn't seated right in the dropout, classic. five minute fix once i actually looked at it instead of assuming it was the pads. i spent twenty bucks on new pads i didn't need. they're in the drawer now with the other stuff i panic-bought. rode it around the block after and it's silent, which is honestly such a relief, small thing but it made my whole afternoon. might bike to work tomorrow if it doesn't rain, though the forecast keeps flip flopping so who knows.",
+      "label": "AI-Generated",
+      "ai_assistance_score": 0.9930920004844666,
+      "confidence": "High",
+      "start_index": 0,
+      "end_index": 860,
+      "word_count": 160,
+      "token_length": 190
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "text": "yeah idk i think i left my charger at moms again. gonna swing by sunday probably. you eat already or you wanna grab tacos? im down either way honestly",
+  "version": "3.3.2",
+  "headline": "Human Written",
+  "prediction": "We believe that this document is fully human-written",
+  "prediction_short": "Human",
+  "fraction_ai": 0.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 1.0,
+  "num_ai_segments": 0,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 1,
+  "windows": [
+    {
+      "text": "yeah idk i think i left my charger at moms again. gonna swing by sunday probably. you eat already or you wanna grab tacos? im down either way honestly",
+      "label": "Human Written",
+      "ai_assistance_score": 0.020430926233530045,
+      "confidence": "High",
+      "start_index": 0,
+      "end_index": 150,
+      "word_count": 29,
+      "token_length": 37
+    }
+  ]
+}

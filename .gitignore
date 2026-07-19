@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Secrets and runtime state. .gitignore is hygiene, not the privacy boundary:
+# the ledger defaults to hashes-only and never persists text unless asked.
+.env
+*.env
+*.key
+*.ledger.jsonl
+ledger*.jsonl
+runs/
+
+# Personal-style corpus workflow (scripts/ can build these locally). The corpus
+# is private human text and must never be committed.
+personal_corpus/
+eval_corpus/**/*.txt
+eval_corpus/*.txt
+
+# macOS
+.DS_Store
+
+# Editor droppings
+*.swp
+*~
+.idea/
+.vscode/

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pangram-fit"
+version = "0.1.0"
+description = "Portable AI-detectability scorer + authenticity-rewrite fitness function for Claude Code and Codex."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Alex Kamysz" }]
+keywords = ["pangram", "ai-detection", "authenticity", "claude-code", "codex"]
+# Core is intentionally ZERO runtime deps (stdlib urllib only) for maximum
+# portability (notably the Codex sandbox, where installing packages is blocked).
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+pangram-fit = "pangram_fit.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pangram_fit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

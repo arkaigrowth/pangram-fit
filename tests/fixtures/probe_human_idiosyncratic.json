@@ -1,0 +1,25 @@
+{
+  "text": "Honestly I burnt the eggs again this morning, third time this week. My roommate looked at me like I'd personally wronged him and three generations of his ancestors. I don't even like eggs that much. I just keep buying them because the carton looks hopeful sitting in the fridge.",
+  "version": "3.3.2",
+  "headline": "AI Generated",
+  "prediction": "We believe that this document is fully AI-generated",
+  "prediction_short": "AI",
+  "fraction_ai": 1.0,
+  "fraction_ai_assisted": 0.0,
+  "fraction_human": 0.0,
+  "num_ai_segments": 1,
+  "num_ai_assisted_segments": 0,
+  "num_human_segments": 0,
+  "windows": [
+    {
+      "text": "Honestly I burnt the eggs again this morning, third time this week. My roommate looked at me like I'd personally wronged him and three generations of his ancestors. I don't even like eggs that much. I just keep buying them because the carton looks hopeful sitting in the fridge.",
+      "label": "AI-Generated",
+      "ai_assistance_score": 0.9923252463340759,
+      "confidence": "High",
+      "start_index": 0,
+      "end_index": 278,
+      "word_count": 49,
+      "token_length": 60
+    }
+  ]
+}
